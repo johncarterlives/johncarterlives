@@ -36,10 +36,10 @@ _AI session 365-day totals cover 234 days of local assistant session history (no
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 38,350 | 82K | 15.4M | 5,769.2M | 291.7M | 95.2% | 981 | 257.5h |
-| gpt-6.1-sol | 3,475 | 29.6M | 665K | 281.7M | 0 | 90.5% | 478 | 16.7h |
+| claude-opus-5-5 | 38,208 | 81K | 15.3M | 5,744.7M | 290.9M | 95.2% | 981 | 257.1h |
 | claude-fable-5-2 | 3,472 | 7K | 2.5M | 590.7M | 39.2M | 93.8% | 12 | 117.3h |
-| gpt-6-luna | 2,671 | 66.8M | 1.3M | 78.1M | 0 | 53.9% | 1,233 | 13.4h |
+| gpt-6.1-sol | 3,461 | 29.4M | 664K | 281.1M | 0 | 90.5% | 474 | 16.7h |
+| gpt-6-luna | 2,669 | 66.7M | 1.3M | 78.1M | 0 | 53.9% | 1,233 | 13.4h |
 | claude-sonnet-5-5 | 2,030 | 21K | 1.5M | 133.5M | 27.1M | 83.1% | 664 | 14.6h |
 | gpt-6.2-astra-fast | 806 | 16.5M | 258K | 94.8M | 0 | 85.1% | 5 | 4.3h |
 | gpt-6.1-sol-fast | 754 | 3.6M | 251K | 95.0M | 0 | 96.3% | 17 | 3.6h |
@@ -51,9 +51,9 @@ _AI session 365-day totals cover 234 days of local assistant session history (no
 | claude-sonnet-4-6 | 6 | 18 | 9K | 29K | 66K | 30.9% | 6 | 0.1h |
 | gpt-6-sol | 6 | 45K | 124 | 0 | 0 | 0.0% | 6 | 0.0h |
 | gpt-6.2-astra | 2 | 38K | 415 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **52,710** | **121.1M** | **23.1M** | **7,096.8M** | **377.5M** | **93.4%** | **3,515** | **433.1h** |
+| **Total** | **52,552** | **120.8M** | **23.0M** | **7,071.8M** | **376.7M** | **93.4%** | **3,511** | **432.6h** |
 
-_7,618.6M total tokens processed. 93.4% cache hit rate._
+_7,592.5M total tokens processed. 93.4% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -108,7 +108,7 @@ _30,945.8M total tokens processed. 94.1% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-11-29 01:00 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-11-29 02:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
