@@ -20,7 +20,7 @@
 | Worker/headless AI generation | 2.0h | 7.3h | 47.3h | 341.4h |
 | Additive observed work | 23.6h | 218.7h | 544.3h | 2,309.3h |
 | Interactive sessions | 36 | 107 | 1,389 | 2,249 |
-| Worker sessions | 87 | 264 | 2,276 | 10,525 |
+| Worker sessions | 89 | 266 | 2,278 | 10,527 |
 
 _Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
 
@@ -36,11 +36,11 @@ _AI session 365-day totals cover 238 days of local assistant session history (no
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 37,665 | 80K | 14.9M | 5,555.0M | 291.7M | 95.0% | 1,127 | 255.5h |
+| claude-opus-5-5 | 37,716 | 80K | 14.9M | 5,560.1M | 292.4M | 95.0% | 1,129 | 255.9h |
 | claude-fable-5-2 | 3,710 | 7K | 2.6M | 630.2M | 41.3M | 93.8% | 12 | 129.7h |
 | claude-sonnet-5-5 | 2,603 | 22K | 1.7M | 177.0M | 30.3M | 85.3% | 741 | 16.7h |
-| gpt-6-luna | 2,254 | 50.0M | 1.3M | 72.8M | 0 | 59.3% | 924 | 13.1h |
-| gpt-6.1-sol | 1,561 | 11.5M | 346K | 128.5M | 0 | 91.7% | 271 | 9.8h |
+| gpt-6-luna | 2,250 | 49.8M | 1.3M | 72.8M | 0 | 59.4% | 920 | 13.0h |
+| gpt-6.1-sol | 1,551 | 11.4M | 345K | 128.0M | 0 | 91.8% | 269 | 9.8h |
 | gpt-6.2-astra-fast | 1,326 | 27.3M | 372K | 171.1M | 0 | 86.2% | 5 | 6.2h |
 | gpt-6.1-sol-fast | 746 | 3.5M | 249K | 94.6M | 0 | 96.4% | 16 | 3.6h |
 | studio-glm-5.3-flash | 627 | 603K | 56K | 25.9M | 0 | 97.7% | 27 | 0.5h |
@@ -51,16 +51,16 @@ _AI session 365-day totals cover 238 days of local assistant session history (no
 | gpt-6-sol | 3 | 25K | 62 | 0 | 0 | 0.0% | 3 | 0.0h |
 | gpt-6.2-astra | 2 | 38K | 415 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6-astra | 1 | 8K | 21 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **51,055** | **98.7M** | **22.7M** | **6,893.1M** | **383.0M** | **93.5%** | **3,228** | **440.4h** |
+| **Total** | **51,092** | **98.4M** | **22.7M** | **6,897.7M** | **383.7M** | **93.5%** | **3,224** | **440.6h** |
 
-_7,397.6M total tokens processed. 93.5% cache hit rate._
+_7,402.6M total tokens processed. 93.5% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | gpt-5.6-sol | 54,086 | 245.8M | 12.5M | 7,425.8M | 0 | 96.8% | 519 | 440.4h |
-| claude-opus-5-5 | 53,559 | 114K | 21.6M | 8,238.5M | 421.0M | 95.1% | 1,167 | 337.7h |
+| claude-opus-5-5 | 53,610 | 114K | 21.6M | 8,243.6M | 421.7M | 95.1% | 1,169 | 338.0h |
 | gpt-6.1-sol | 38,449 | 220.7M | 8.1M | 4,031.8M | 0 | 94.8% | 2,153 | 216.5h |
 | gpt-6.1-sol-fast | 24,246 | 84.2M | 6.9M | 3,587.5M | 0 | 97.7% | 99 | 195.2h |
 | gpt-5.6-terra | 16,886 | 284.7M | 3.0M | 1,283.6M | 0 | 81.8% | 1,615 | 58.0h |
@@ -89,9 +89,9 @@ _7,397.6M total tokens processed. 93.5% cache hit rate._
 | mtplx-qwen38-27b-optimized-quality | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | nemotron-3.5-lightning-30b-a3b | 1 | 49K | 107 | 0 | 0 | 0.0% | 1 | 0.0h |
 | qwen/qwen3.8-flash | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **236,144** | **1,379.4M** | **70.0M** | **29,920.2M** | **513.6M** | **94%** | **11,814** | **1,674.3h** |
+| **Total** | **236,195** | **1,379.4M** | **70.0M** | **29,925.3M** | **514.3M** | **94%** | **11,816** | **1,674.6h** |
 
-_31,883.4M total tokens processed. 94% cache hit rate._
+_31,889.2M total tokens processed. 94% cache hit rate._
 <!-- STATS-END -->
 
 <!-- CONTRIBUTIONS-START -->
@@ -108,7 +108,7 @@ _31,883.4M total tokens processed. 94% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-03 00:01 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-03 01:02 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
