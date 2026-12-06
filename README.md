@@ -19,8 +19,8 @@
 | Worker-classified human attention | 0.0h | 0.0h | 0.1h | 128.8h |
 | Worker/headless AI generation | 2.8h | 11.6h | 49.0h | 347.8h |
 | Additive observed work | 41.1h | 196.6h | 633.1h | 2,420.8h |
-| Interactive sessions | 174 | 495 | 1,769 | 2,647 |
-| Worker sessions | 94 | 349 | 2,051 | 10,672 |
+| Interactive sessions | 175 | 496 | 1,770 | 2,648 |
+| Worker sessions | 96 | 351 | 2,053 | 10,674 |
 
 _Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
 
@@ -36,10 +36,10 @@ _AI session 365-day totals cover 241 days of local assistant session history (no
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 40,908 | 87K | 16.2M | 5,954.0M | 319.8M | 94.9% | 1,208 | 277.1h |
+| claude-opus-5-5 | 40,970 | 88K | 16.2M | 5,963.0M | 320.4M | 94.9% | 1,209 | 277.3h |
 | claude-fable-5-2 | 3,718 | 7K | 2.6M | 630.4M | 41.5M | 93.8% | 17 | 129.8h |
 | claude-sonnet-5-5 | 3,323 | 48K | 2.2M | 214.2M | 33.4M | 86.5% | 1,099 | 19.1h |
-| gpt-6-luna | 2,088 | 42.6M | 1.3M | 72.3M | 0 | 62.9% | 734 | 12.9h |
+| gpt-6-luna | 2,085 | 42.5M | 1.3M | 72.3M | 0 | 62.9% | 730 | 12.9h |
 | gpt-6.2-astra-fast | 1,326 | 27.3M | 372K | 171.1M | 0 | 86.2% | 5 | 6.2h |
 | gpt-6.1-sol | 815 | 5.5M | 241K | 69.5M | 0 | 92.7% | 209 | 6.9h |
 | gpt-6.1-sol-fast | 746 | 3.5M | 249K | 94.6M | 0 | 96.4% | 16 | 3.6h |
@@ -51,20 +51,20 @@ _AI session 365-day totals cover 241 days of local assistant session history (no
 | gpt-6-sol | 3 | 25K | 62 | 0 | 0 | 0.0% | 3 | 0.0h |
 | gpt-6.2-astra | 2 | 38K | 415 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6-astra | 1 | 8K | 21 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **54,123** | **85.2M** | **24.4M** | **7,269.8M** | **414.3M** | **93.6%** | **3,422** | **461.4h** |
+| **Total** | **54,182** | **85.2M** | **24.5M** | **7,278.8M** | **414.9M** | **93.6%** | **3,419** | **461.6h** |
 
-_7,793.9M total tokens processed. 93.6% cache hit rate._
+_7,803.5M total tokens processed. 93.6% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 59,784 | 127K | 24.1M | 9,095.5M | 473.9M | 95.0% | 1,309 | 372.0h |
+| claude-opus-5-5 | 59,861 | 128K | 24.1M | 9,105.4M | 474.6M | 95.0% | 1,312 | 372.2h |
 | gpt-5.6-sol | 54,086 | 245.8M | 12.5M | 7,425.8M | 0 | 96.8% | 519 | 440.4h |
 | gpt-6.1-sol | 38,469 | 220.9M | 8.1M | 4,031.8M | 0 | 94.8% | 2,173 | 216.6h |
 | gpt-6.1-sol-fast | 24,246 | 84.2M | 6.9M | 3,587.5M | 0 | 97.7% | 99 | 195.2h |
 | gpt-5.6-terra | 16,886 | 284.7M | 3.0M | 1,283.6M | 0 | 81.8% | 1,615 | 58.0h |
-| gpt-6-luna | 14,368 | 323.9M | 4.9M | 991.4M | 0 | 75.4% | 4,332 | 57.3h |
+| gpt-6-luna | 14,369 | 324.0M | 4.9M | 991.4M | 0 | 75.4% | 4,332 | 57.3h |
 | gpt-6-astra | 12,814 | 62.3M | 3.8M | 2,130.0M | 0 | 97.2% | 398 | 128.9h |
 | gpt-5.5 | 7,076 | 45.3M | 2.0M | 717.6M | 0 | 94.1% | 127 | 33.4h |
 | claude-fable-5-2 | 3,718 | 7K | 2.6M | 630.4M | 41.5M | 93.8% | 17 | 129.8h |
@@ -89,9 +89,9 @@ _7,793.9M total tokens processed. 93.6% cache hit rate._
 | mtplx-qwen38-27b-optimized-quality | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | nemotron-3.5-lightning-30b-a3b | 1 | 49K | 107 | 0 | 0 | 0.0% | 1 | 0.0h |
 | qwen/qwen3.8-flash | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **243,271** | **1,382.4M** | **73.1M** | **30,818.2M** | **570.0M** | **94%** | **12,358** | **1,712.5h** |
+| **Total** | **243,349** | **1,382.5M** | **73.1M** | **30,828.1M** | **570.7M** | **94%** | **12,361** | **1,712.8h** |
 
-_32,843.8M total tokens processed. 94% cache hit rate._
+_32,854.6M total tokens processed. 94% cache hit rate._
 <!-- STATS-END -->
 
 <!-- CONTRIBUTIONS-START -->
@@ -108,7 +108,7 @@ _32,843.8M total tokens processed. 94% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-06 01:02 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-06 02:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
