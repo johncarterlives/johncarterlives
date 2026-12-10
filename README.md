@@ -20,7 +20,7 @@
 | Worker/headless AI generation | 1.0h | 12.5h | 41.1h | 356.1h |
 | Additive observed work | 34.5h | 238.5h | 673.7h | 2,582.1h |
 | Interactive sessions | 130 | 811 | 1,084 | 3,051 |
-| Worker sessions | 36 | 314 | 1,511 | 10,850 |
+| Worker sessions | 37 | 315 | 1,512 | 10,851 |
 
 _Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
 
@@ -36,7 +36,7 @@ _AI session 365-day totals cover 246 days of local assistant session history (no
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 45,881 | 98K | 17.9M | 6,610.2M | 378.1M | 94.6% | 1,251 | 304.8h |
+| claude-opus-5-5 | 45,872 | 98K | 17.9M | 6,609.6M | 378.5M | 94.6% | 1,251 | 304.7h |
 | claude-sonnet-5-5 | 3,811 | 80K | 2.4M | 231.1M | 35.8M | 86.6% | 1,394 | 20.8h |
 | claude-fable-5-2 | 3,729 | 7K | 2.6M | 630.6M | 41.7M | 93.8% | 23 | 129.9h |
 | gpt-6-luna | 2,031 | 40.1M | 1.5M | 75.3M | 0 | 65.3% | 551 | 13.6h |
@@ -45,7 +45,7 @@ _AI session 365-day totals cover 246 days of local assistant session history (no
 | gpt-6.1-sol-fast | 746 | 3.5M | 249K | 94.6M | 0 | 96.4% | 16 | 3.6h |
 | studio-glm-5.3-flash | 627 | 603K | 56K | 25.9M | 0 | 97.7% | 27 | 0.5h |
 | gpt-6.2-sol-fast | 159 | 3.5M | 56K | 21.1M | 0 | 85.6% | 3 | 0.7h |
-| claude-haiku-5-5 | 139 | 556 | 722K | 1.4M | 12.4M | 10.6% | 83 | 2.3h |
+| claude-haiku-5-5 | 135 | 540 | 721K | 1.3M | 12.3M | 9.8% | 79 | 2.3h |
 | gpt-6.2-sol | 88 | 1.8M | 36K | 10.7M | 0 | 85.1% | 3 | 1.0h |
 | openai/gpt-6.1-sol | 7 | 21 | 2K | 0 | 20K | 0.0% | 7 | 0.0h |
 | claude-sonnet-4-6 | 6 | 18 | 9K | 29K | 66K | 30.9% | 6 | 0.1h |
@@ -53,15 +53,15 @@ _AI session 365-day totals cover 246 days of local assistant session history (no
 | gpt-6.2-astra | 2 | 38K | 415 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-5.5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6-astra | 1 | 8K | 21 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **59,406** | **82.8M** | **26.3M** | **7,942.0M** | **468.2M** | **93.5%** | **3,463** | **490.7h** |
+| **Total** | **59,393** | **82.8M** | **26.3M** | **7,941.3M** | **468.5M** | **93.5%** | **3,459** | **490.6h** |
 
-_8,519.4M total tokens processed. 93.5% cache hit rate._
+_8,518.9M total tokens processed. 93.5% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 68,924 | 147K | 27.4M | 10,313.2M | 559.3M | 94.9% | 1,528 | 416.0h |
+| claude-opus-5-5 | 68,931 | 147K | 27.4M | 10,313.6M | 559.8M | 94.8% | 1,529 | 416.0h |
 | gpt-5.6-sol | 54,086 | 245.8M | 12.5M | 7,425.8M | 0 | 96.8% | 519 | 440.4h |
 | gpt-6.1-sol | 38,502 | 220.9M | 8.1M | 4,031.8M | 0 | 94.8% | 2,206 | 216.7h |
 | gpt-6.1-sol-fast | 24,246 | 84.2M | 6.9M | 3,587.5M | 0 | 97.7% | 99 | 195.2h |
@@ -92,9 +92,9 @@ _8,519.4M total tokens processed. 93.5% cache hit rate._
 | mtplx-qwen38-27b-optimized-quality | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | nemotron-3.5-lightning-30b-a3b | 1 | 49K | 107 | 0 | 0 | 0.0% | 1 | 0.0h |
 | qwen/qwen3.8-flash | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **253,161** | **1,386.2M** | **76.8M** | **32,058.5M** | **658.6M** | **94%** | **12,938** | **1,759.9h** |
+| **Total** | **253,168** | **1,386.2M** | **76.8M** | **32,058.9M** | **659.0M** | **94%** | **12,939** | **1,759.9h** |
 
-_34,180.3M total tokens processed. 94% cache hit rate._
+_34,181.1M total tokens processed. 94% cache hit rate._
 <!-- STATS-END -->
 
 <!-- CONTRIBUTIONS-START -->
@@ -112,7 +112,7 @@ _34,180.3M total tokens processed. 94% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-10 09:01 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-10 10:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
