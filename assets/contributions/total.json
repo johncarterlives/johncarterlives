@@ -1,10 +1,10 @@
 {
   "schema": "aidevops.total-contributions/v1",
   "user": "johncarterlives",
-  "updated": "2026-12-10",
-  "through": "2026-12-09",
+  "updated": "2026-12-11",
+  "through": "2026-12-10",
   "metric": "GitHub contributionCalendar.totalContributions",
-  "total": 2153,
+  "total": 2197,
   "months": [
     {
       "month": "2026-04",
@@ -48,8 +48,8 @@
     },
     {
       "month": "2026-12",
-      "total": 291,
-      "cumulative": 2153
+      "total": 335,
+      "cumulative": 2197
     }
   ]
 }
