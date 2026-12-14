@@ -38,7 +38,7 @@ _Assistant session sources: OpenCode, OpenCode 2._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 44,550 | 163K | 16.8M | 6,207.4M | 352.9M | 94.6% | 1,256 | 263.2h |
+| claude-opus-5-5 | 44,584 | 163K | 16.8M | 6,205.8M | 352.9M | 94.6% | 1,258 | 263.3h |
 | studio-glm-5.3-flash | 7,140 | 11.0M | 864K | 732.3M | 0 | 98.5% | 83 | 10.8h |
 | claude-fable-5-2 | 3,666 | 7K | 2.6M | 620.9M | 40.7M | 93.8% | 24 | 129.5h |
 | claude-sonnet-5-5 | 3,182 | 72K | 1.6M | 209.6M | 18.0M | 92.1% | 962 | 11.0h |
@@ -61,15 +61,15 @@ _Assistant session sources: OpenCode, OpenCode 2._
 | gpt-6.2-astra | 2 | 38K | 415 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-5.5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6-astra | 1 | 8K | 21 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **62,252** | **77.3M** | **24.2M** | **8,092.5M** | **413.5M** | **94.3%** | **2,635** | **440.7h** |
+| **Total** | **62,286** | **77.3M** | **24.3M** | **8,090.9M** | **413.5M** | **94.3%** | **2,637** | **440.8h** |
 
-_8,607.8M total tokens processed. 94.3% cache hit rate._
+_8,606.1M total tokens processed. 94.3% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 77,046 | 232K | 30.4M | 11,341.8M | 608.5M | 94.9% | 1,725 | 447.8h |
+| claude-opus-5-5 | 77,119 | 232K | 30.5M | 11,346.2M | 608.8M | 94.9% | 1,729 | 448.1h |
 | gpt-5.6-sol | 54,086 | 245.8M | 12.5M | 7,425.8M | 0 | 96.8% | 519 | 440.4h |
 | gpt-6.1-sol | 38,514 | 220.9M | 8.1M | 4,031.8M | 0 | 94.8% | 2,218 | 216.7h |
 | gpt-6.1-sol-fast | 24,246 | 84.2M | 6.9M | 3,587.5M | 0 | 97.7% | 99 | 195.2h |
@@ -106,17 +106,17 @@ _8,607.8M total tokens processed. 94.3% cache hit rate._
 | mtplx-qwen38-27b-optimized-quality | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | nemotron-3.5-lightning-30b-a3b | 1 | 49K | 107 | 0 | 0 | 0.0% | 1 | 0.0h |
 | qwen/qwen3.8-flash | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **268,660** | **1,400.5M** | **81.2M** | **33,855.0M** | **710.5M** | **94.1%** | **13,446** | **1,810.2h** |
+| **Total** | **268,733** | **1,400.5M** | **81.3M** | **33,859.3M** | **710.8M** | **94.1%** | **13,450** | **1,810.5h** |
 
-_36,047.4M total tokens processed. 94.1% cache hit rate._
+_36,052.1M total tokens processed. 94.1% cache hit rate._
 
 ## AI Harness Usage
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 8,463 | 725.6M | 205,446 | 26,637.4M | 11,594 |
-| OpenCode 2 | 53,789 | 7,882.1M | 63,214 | 9,409.9M | 1,852 |
-| **Total** | **62,252** | **8,607.8M** | **268,660** | **36,047.4M** | **13,446** |
+| OpenCode | 8,452 | 724.8M | 205,447 | 26,637.4M | 11,595 |
+| OpenCode 2 | 53,834 | 7,881.3M | 63,286 | 9,414.6M | 1,855 |
+| **Total** | **62,286** | **8,606.1M** | **268,733** | **36,052.1M** | **13,450** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -137,7 +137,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-14 15:00 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-14 16:01 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
