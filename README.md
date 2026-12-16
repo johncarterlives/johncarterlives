@@ -12,15 +12,15 @@
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 16.6h | 112.1h | 353.3h | ~3835h* |
+| Screen time (Mac) | 24h | 118.1h | 353.3h | ~3877h* |
 | Input activity (Mac) | unavailable | unavailable | unavailable | unavailable |
-| Interactive human attention | 7.5h | 118.7h | 313.9h | 794.2h |
-| Interactive AI generation | 18.1h | 91.0h | 390.9h | 1471.4h |
-| Worker-classified human attention | 0.0h | 0.0h | 0.0h | 128.8h |
-| Worker/headless AI generation | 3.5h | 21.8h | 51.8h | 373.7h |
-| Additive observed work | 29.1h | 231.5h | 756.6h | 2,725.1h |
-| Interactive sessions | 610 | 1,166 | 1,828 | 3,820 |
-| Worker sessions | 63 | 360 | 1,231 | 11,121 |
+| Interactive human attention | 6.6h | 105.9h | 316.6h | 800.7h |
+| Interactive AI generation | 11.1h | 79.7h | 397.4h | 1482.5h |
+| Worker-classified human attention | 1.0h | 1.0h | 1.0h | 129.8h |
+| Worker/headless AI generation | 3.9h | 22.5h | 54.1h | 377.6h |
+| Additive observed work | 22.1h | 208.6h | 768.6h | 2,747.2h |
+| Interactive sessions | 424 | 1,307 | 2,220 | 4,228 |
+| Worker sessions | 55 | 362 | 1,244 | 11,176 |
 
 _Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
 
@@ -30,7 +30,7 @@ _Periods are completed local calendar days ending at midnight; today is excluded
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 251 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 252 days of local assistant session history (not extrapolated)._
 
 _Assistant session sources: OpenCode, OpenCode 2._
 
@@ -38,12 +38,12 @@ _Assistant session sources: OpenCode, OpenCode 2._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 46,998 | 276K | 18.0M | 6,461.0M | 378.9M | 94.5% | 1,362 | 273.2h |
+| claude-opus-5-5 | 47,006 | 276K | 18.0M | 6,461.6M | 379.0M | 94.5% | 1,363 | 273.2h |
 | studio-glm-5.3-flash | 7,559 | 11.8M | 970K | 758.4M | 0 | 98.5% | 153 | 12.4h |
 | claude-fable-5-2 | 3,753 | 8K | 2.6M | 629.2M | 41.5M | 93.8% | 38 | 130.4h |
 | claude-sonnet-5-5 | 3,250 | 72K | 1.7M | 209.9M | 18.4M | 91.9% | 1,028 | 11.4h |
 | gpt-6.2-astra-fast | 1,326 | 27.3M | 372K | 171.1M | 0 | 86.2% | 5 | 6.2h |
-| gpt-6-luna | 1,116 | 24.9M | 1.3M | 36.2M | 0 | 59.3% | 160 | 10.6h |
+| gpt-6-luna | 1,112 | 24.8M | 1.3M | 36.2M | 0 | 59.4% | 156 | 10.6h |
 | gpt-6.1-sol | 458 | 1.2M | 47K | 13.3M | 0 | 91.3% | 251 | 0.9h |
 | deepseek-v4.1-flash | 263 | 676K | 73K | 2.7M | 0 | 80.2% | 213 | 1.5h |
 | kimi-k3.1-pro | 241 | 1.9M | 81K | 32.2M | 0 | 94.4% | 17 | 4.5h |
@@ -64,15 +64,15 @@ _Assistant session sources: OpenCode, OpenCode 2._
 | gpt-6.2-astra | 2 | 38K | 415 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-5.6-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6.1-terra | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **65,859** | **75.5M** | **25.8M** | **8,383.1M** | **440.7M** | **94.2%** | **3,436** | **455.3h** |
+| **Total** | **65,863** | **75.4M** | **25.8M** | **8,383.6M** | **440.8M** | **94.2%** | **3,433** | **455.3h** |
 
-_8,925.3M total tokens processed. 94.2% cache hit rate._
+_8,925.8M total tokens processed. 94.2% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 80,684 | 348K | 32.1M | 11,753.2M | 643.6M | 94.8% | 1,879 | 463.6h |
+| claude-opus-5-5 | 80,716 | 348K | 32.2M | 11,755.3M | 643.9M | 94.8% | 1,882 | 463.7h |
 | gpt-5.6-sol | 54,087 | 245.8M | 12.5M | 7,425.8M | 0 | 96.8% | 520 | 440.4h |
 | gpt-6.1-sol | 38,695 | 220.9M | 8.1M | 4,031.8M | 0 | 94.8% | 2,399 | 216.8h |
 | gpt-6.1-sol-fast | 24,246 | 84.2M | 6.9M | 3,587.5M | 0 | 97.7% | 99 | 195.2h |
@@ -111,17 +111,17 @@ _8,925.3M total tokens processed. 94.2% cache hit rate._
 | mtplx-qwen38-27b-optimized-quality | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | nemotron-3.5-lightning-30b-a3b | 1 | 49K | 107 | 0 | 0 | 0.0% | 1 | 0.0h |
 | qwen/qwen3.8-flash | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **273,584** | **1,402.6M** | **83.3M** | **34,303.7M** | **747.0M** | **94.1%** | **14,412** | **1,831.1h** |
+| **Total** | **273,616** | **1,402.6M** | **83.3M** | **34,305.9M** | **747.3M** | **94.1%** | **14,415** | **1,831.2h** |
 
-_36,536.7M total tokens processed. 94.1% cache hit rate._
+_36,539.2M total tokens processed. 94.1% cache hit rate._
 
 ## AI Harness Usage
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 8,901 | 701.2M | 206,378 | 26,646.2M | 12,472 |
-| OpenCode 2 | 56,958 | 8,224.0M | 67,206 | 9,890.5M | 1,940 |
-| **Total** | **65,859** | **8,925.3M** | **273,584** | **36,536.7M** | **14,412** |
+| OpenCode | 8,874 | 699.3M | 206,379 | 26,646.2M | 12,473 |
+| OpenCode 2 | 56,989 | 8,226.5M | 67,237 | 9,893.0M | 1,942 |
+| **Total** | **65,863** | **8,925.8M** | **273,616** | **36,539.2M** | **14,415** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -142,7 +142,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-16 06:00 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-16 07:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
