@@ -38,12 +38,12 @@ _Assistant session sources: OpenCode, OpenCode 2._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 46,199 | 265K | 17.7M | 6,239.2M | 374.1M | 94.3% | 1,393 | 265.3h |
+| claude-opus-5-5 | 46,164 | 286K | 17.7M | 6,229.4M | 375.7M | 94.3% | 1,394 | 265.2h |
 | studio-glm-5.3-flash | 7,696 | 11.9M | 997K | 765.7M | 0 | 98.5% | 162 | 13.2h |
-| claude-fable-5-2 | 3,786 | 8K | 2.7M | 629.3M | 43.6M | 93.5% | 66 | 131.8h |
+| claude-fable-5-2 | 3,792 | 8K | 2.7M | 629.4M | 43.8M | 93.5% | 69 | 131.8h |
 | claude-sonnet-5-5 | 2,825 | 82K | 1.6M | 162.2M | 16.4M | 90.8% | 1,102 | 10.1h |
 | gpt-6.2-astra-fast | 1,326 | 27.3M | 372K | 171.1M | 0 | 86.2% | 5 | 6.2h |
-| gpt-6-luna | 1,062 | 22.7M | 1.3M | 36.2M | 0 | 61.4% | 124 | 10.1h |
+| gpt-6-luna | 1,061 | 22.7M | 1.3M | 36.2M | 0 | 61.5% | 124 | 10.1h |
 | gpt-6.1-sol | 432 | 1.0M | 43K | 12.1M | 0 | 91.9% | 247 | 0.8h |
 | deepseek-v4.1-flash | 264 | 771K | 73K | 2.7M | 0 | 78.0% | 213 | 1.5h |
 | kimi-k3.1-pro | 241 | 1.9M | 81K | 32.2M | 0 | 94.4% | 17 | 4.5h |
@@ -52,7 +52,6 @@ _Assistant session sources: OpenCode, OpenCode 2._
 | gemini-4-argon | 115 | 456K | 14K | 0 | 0 | 0.0% | 115 | 0.5h |
 | qwen4-max | 94 | 652 | 91K | 12.0M | 444K | 96.4% | 4 | 0.4h |
 | gpt-6.2-sol | 88 | 1.8M | 36K | 10.7M | 0 | 85.1% | 3 | 1.0h |
-| openai/gpt-6.3-astra | 54 | 162 | 10K | 3.0M | 140K | 95.6% | 1 | 0.1h |
 | openai/gpt-6.1-sol | 25 | 75 | 8K | 0 | 122K | 0.0% | 25 | 0.1h |
 | big-pickle | 16 | 76K | 3K | 595K | 0 | 88.6% | 1 | 0.1h |
 | gpt-6-sol | 3 | 8K | 20 | 0 | 0 | 0.0% | 3 | 0.0h |
@@ -63,15 +62,15 @@ _Assistant session sources: OpenCode, OpenCode 2._
 | gpt-5.6-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6.1-sol-fast | 1 | 28K | 479 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6.1-terra | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **64,559** | **72.1M** | **25.2M** | **8,098.8M** | **435.3M** | **94.1%** | **3,551** | **446.8h** |
+| **Total** | **64,475** | **72.1M** | **25.2M** | **8,086.0M** | **436.9M** | **94.1%** | **3,553** | **446.6h** |
 
-_8,631.5M total tokens processed. 94.1% cache hit rate._
+_8,620.4M total tokens processed. 94.1% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 83,272 | 344K | 33.2M | 12,042.1M | 664.4M | 94.8% | 1,975 | 474.6h |
+| claude-opus-5-5 | 83,374 | 365K | 33.3M | 12,054.5M | 666.7M | 94.8% | 1,976 | 475.0h |
 | gpt-5.6-sol | 54,087 | 245.8M | 12.5M | 7,425.8M | 0 | 96.8% | 520 | 440.4h |
 | gpt-6.1-sol | 38,695 | 220.9M | 8.1M | 4,031.8M | 0 | 94.8% | 2,399 | 216.8h |
 | gpt-6.1-sol-fast | 24,246 | 84.2M | 6.9M | 3,587.5M | 0 | 97.7% | 99 | 195.2h |
@@ -81,7 +80,7 @@ _8,631.5M total tokens processed. 94.1% cache hit rate._
 | studio-glm-5.3-flash | 8,186 | 13.8M | 1.1M | 799.9M | 0 | 98.3% | 179 | 14.2h |
 | gpt-5.5 | 7,078 | 45.3M | 2.0M | 717.6M | 0 | 94.1% | 129 | 33.4h |
 | claude-sonnet-5-5 | 4,484 | 102K | 2.8M | 253.4M | 41.0M | 86.0% | 1,794 | 24.3h |
-| claude-fable-5-2 | 3,851 | 8K | 2.7M | 639.0M | 44.6M | 93.5% | 67 | 132.2h |
+| claude-fable-5-2 | 3,857 | 8K | 2.7M | 639.1M | 44.8M | 93.4% | 70 | 132.2h |
 | gpt-6-sol | 2,982 | 26.8M | 437K | 233.2M | 0 | 89.7% | 328 | 14.7h |
 | gpt-5.6-luna | 2,180 | 46.4M | 530K | 186.8M | 0 | 80.1% | 471 | 31.8h |
 | gpt-6.2-astra-fast | 1,326 | 27.3M | 372K | 171.1M | 0 | 86.2% | 5 | 6.2h |
@@ -95,7 +94,6 @@ _8,631.5M total tokens processed. 94.1% cache hit rate._
 | gemma4:26b-mlx | 82 | 4.1M | 26K | 0 | 0 | 0.0% | 5 | 1.1h |
 | muse-spark-1.3-contributor-free | 63 | 906K | 23K | 7.6M | 0 | 89.4% | 3 | 0.2h |
 | big-pickle | 60 | 334K | 18K | 3.6M | 0 | 91.7% | 4 | 0.3h |
-| openai/gpt-6.3-astra | 54 | 162 | 10K | 3.0M | 140K | 95.6% | 1 | 0.1h |
 | openai/gpt-6.1-sol | 25 | 75 | 8K | 0 | 122K | 0.0% | 25 | 0.1h |
 | qwen3.8-flash | 22 | 87K | 2K | 1.3M | 0 | 93.9% | 1 | 0.1h |
 | gemma4-agent | 17 | 314K | 4K | 0 | 0 | 0.0% | 2 | 0.1h |
@@ -109,17 +107,17 @@ _8,631.5M total tokens processed. 94.1% cache hit rate._
 | mtplx-qwen38-27b-optimized-quality | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | nemotron-3.5-lightning-30b-a3b | 1 | 49K | 107 | 0 | 0 | 0.0% | 1 | 0.0h |
 | qwen/qwen3.8-flash | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **276,435** | **1,402.6M** | **84.5M** | **34,599.9M** | **770.7M** | **94.1%** | **14,655** | **1,844.6h** |
+| **Total** | **276,489** | **1,402.6M** | **84.6M** | **34,609.3M** | **773.0M** | **94.1%** | **14,657** | **1,844.9h** |
 
-_36,857.8M total tokens processed. 94.1% cache hit rate._
+_36,869.6M total tokens processed. 94.1% cache hit rate._
 
 ## AI Harness Usage
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 10,715 | 999.2M | 209,193 | 27,031.3M | 12,625 |
-| OpenCode 2 | 53,844 | 7,632.2M | 67,242 | 9,826.4M | 2,030 |
-| **Total** | **64,559** | **8,631.5M** | **276,435** | **36,857.8M** | **14,655** |
+| OpenCode | 11,400 | 1,086.8M | 209,878 | 27,118.9M | 12,638 |
+| OpenCode 2 | 53,075 | 7,533.6M | 66,611 | 9,750.7M | 2,019 |
+| **Total** | **64,475** | **8,620.4M** | **276,489** | **36,869.6M** | **14,657** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -140,7 +138,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-17 23:03 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-18 00:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
