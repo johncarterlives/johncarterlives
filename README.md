@@ -39,7 +39,7 @@ _Assistant session sources: OpenCode, OpenCode 2._
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-opus-5-5 | 9,019 | 82K | 4.3M | 1,080.1M | 61.5M | 94.6% | 228 | 29.3h |
-| claude-opus-5-6 | 7,835 | 38K | 8.1M | 1,058.4M | 115.2M | 90.2% | 146 | 66.3h |
+| claude-opus-5-6 | 7,949 | 39K | 8.2M | 1,075.1M | 116.4M | 90.2% | 148 | 67.2h |
 | claude-sonnet-5-6 | 4,489 | 15K | 1.0M | 166.4M | 16.1M | 91.2% | 3,086 | 9.7h |
 | claude-sonnet-5-5 | 788 | 245K | 478K | 9.5M | 6.3M | 59.1% | 687 | 3.1h |
 | studio-glm-5.3-flash | 723 | 1.6M | 129K | 39.7M | 0 | 96.1% | 42 | 3.1h |
@@ -51,22 +51,22 @@ _Assistant session sources: OpenCode, OpenCode 2._
 | claude-haiku-5-5 | 18 | 72 | 2K | 0 | 20K | 0.0% | 18 | 0.0h |
 | deepseek-v4.1-flash | 6 | 161K | 125 | 0 | 0 | 0.0% | 6 | 0.0h |
 | minimax-m4 | 1 | 13K | 4 | 128 | 0 | 1.0% | 1 | 0.0h |
-| **Total** | **24,088** | **2.9M** | **14.9M** | **2,438.2M** | **212.0M** | **91.9%** | **4,500** | **121.5h** |
+| **Total** | **24,202** | **2.9M** | **15.0M** | **2,454.9M** | **213.1M** | **91.9%** | **4,502** | **122.4h** |
 
-_2,668.1M total tokens processed. 91.9% cache hit rate._
+_2,686.1M total tokens processed. 91.9% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 44,551 | 307K | 18.0M | 5,796.8M | 364.6M | 94.1% | 1,266 | 246.3h |
-| claude-opus-5-6 | 7,835 | 38K | 8.1M | 1,058.4M | 115.2M | 90.2% | 146 | 66.3h |
-| studio-glm-5.3-flash | 7,615 | 12.7M | 1.0M | 773.9M | 0 | 98.4% | 165 | 15.2h |
+| claude-opus-5-5 | 44,217 | 306K | 17.9M | 5,743.8M | 362.8M | 94.1% | 1,261 | 245.2h |
+| claude-opus-5-6 | 7,949 | 39K | 8.2M | 1,075.1M | 116.4M | 90.2% | 148 | 67.2h |
+| studio-glm-5.3-flash | 7,594 | 12.7M | 1.0M | 773.9M | 0 | 98.4% | 165 | 15.2h |
 | claude-sonnet-5-6 | 4,489 | 15K | 1.0M | 166.4M | 16.1M | 91.2% | 3,086 | 9.7h |
 | claude-sonnet-5-5 | 3,162 | 325K | 1.8M | 128.5M | 19.7M | 86.5% | 1,741 | 11.9h |
-| claude-fable-5-2 | 2,486 | 6K | 1.7M | 363.0M | 35.6M | 91.1% | 132 | 122.0h |
+| claude-fable-5-2 | 2,449 | 6K | 1.7M | 356.3M | 35.2M | 91.0% | 132 | 121.8h |
 | gpt-6.2-astra-fast | 1,326 | 27.3M | 372K | 171.1M | 0 | 86.2% | 5 | 6.2h |
-| gpt-6-luna | 874 | 15.9M | 942K | 35.1M | 819K | 67.7% | 121 | 7.5h |
+| gpt-6-luna | 870 | 15.7M | 930K | 35.1M | 819K | 68.0% | 119 | 7.5h |
 | kimi-k3.1-pro | 328 | 2.2M | 102K | 36.3M | 208K | 93.6% | 36 | 4.8h |
 | deepseek-v4.1-flash | 269 | 838K | 73K | 2.7M | 0 | 76.6% | 218 | 1.5h |
 | kimi-k3.2-flash | 251 | 31K | 129K | 7.9M | 730K | 91.2% | 74 | 0.9h |
@@ -87,9 +87,9 @@ _2,668.1M total tokens processed. 91.9% cache hit rate._
 | gpt-6.1-sol-fast | 1 | 28K | 479 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6.1-terra | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | minimax-m4 | 1 | 13K | 4 | 128 | 0 | 1.0% | 1 | 0.0h |
-| **Total** | **74,146** | **65.3M** | **33.8M** | **8,577.5M** | **554.1M** | **93.3%** | **7,566** | **495.5h** |
+| **Total** | **73,864** | **65.1M** | **33.8M** | **8,534.4M** | **553.1M** | **93.2%** | **7,563** | **495.0h** |
 
-_9,230.9M total tokens processed. 93.3% cache hit rate._
+_9,186.6M total tokens processed. 93.2% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -103,7 +103,7 @@ _9,230.9M total tokens processed. 93.3% cache hit rate._
 | gpt-6-luna | 14,656 | 329.2M | 5.1M | 1,000.6M | 819K | 75.2% | 4,395 | 59.5h |
 | gpt-6-astra | 12,815 | 62.3M | 3.8M | 2,130.0M | 0 | 97.2% | 399 | 128.9h |
 | studio-glm-5.3-flash | 8,821 | 15.3M | 1.2M | 834.0M | 0 | 98.2% | 216 | 16.8h |
-| claude-opus-5-6 | 7,835 | 38K | 8.1M | 1,058.4M | 115.2M | 90.2% | 146 | 66.3h |
+| claude-opus-5-6 | 7,949 | 39K | 8.2M | 1,075.1M | 116.4M | 90.2% | 148 | 67.2h |
 | gpt-5.5 | 7,078 | 45.3M | 2.0M | 717.6M | 0 | 94.1% | 129 | 33.4h |
 | claude-sonnet-5-5 | 5,251 | 346K | 3.3M | 262.9M | 47.1M | 84.7% | 2,464 | 27.3h |
 | claude-fable-5-2 | 4,523 | 10K | 3.3M | 705.3M | 55.3M | 92.7% | 142 | 140.1h |
@@ -136,17 +136,17 @@ _9,230.9M total tokens processed. 93.3% cache hit rate._
 | mtplx-qwen38-27b-optimized-quality | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | nemotron-3.5-lightning-30b-a3b | 1 | 49K | 107 | 0 | 0 | 0.0% | 1 | 0.0h |
 | qwen/qwen3.8-flash | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **299,164** | **1,405.2M** | **98.9M** | **36,894.3M** | **972.8M** | **93.9%** | **19,081** | **1,961.5h** |
+| **Total** | **299,278** | **1,405.2M** | **99.0M** | **36,911.0M** | **974.0M** | **93.9%** | **19,083** | **1,962.4h** |
 
-_39,371.3M total tokens processed. 93.9% cache hit rate._
+_39,389.3M total tokens processed. 93.9% cache hit rate._
 
 ## AI Harness Usage
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 12,017 | 1,256.7M | 213,382 | 27,557.7M | 12,830 |
-| OpenCode 2 | 62,129 | 7,974.2M | 85,782 | 11,813.6M | 6,251 |
-| **Total** | **74,146** | **9,230.9M** | **299,164** | **39,371.3M** | **19,081** |
+| OpenCode | 12,004 | 1,255.7M | 213,383 | 27,557.7M | 12,831 |
+| OpenCode 2 | 61,860 | 7,930.8M | 85,895 | 11,831.6M | 6,252 |
+| **Total** | **73,864** | **9,186.6M** | **299,278** | **39,389.3M** | **19,083** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -167,7 +167,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-24 13:00 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-24 14:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
