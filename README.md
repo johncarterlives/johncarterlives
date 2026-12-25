@@ -12,15 +12,15 @@
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Screen time (Mac) | 16.5h | 71.4h | 383.9h | ~3907h* |
+| Screen time (Mac) | 0.7h | 59.1h | 383.1h | ~3879h* |
 | Input activity (Mac) | unavailable | unavailable | unavailable | unavailable |
-| Interactive human attention | 5.3h | 28.7h | 321.2h | 833.4h |
-| Interactive AI generation | 20.1h | 75.8h | 374.0h | 1567.2h |
-| Worker-classified human attention | 0.8h | 2.2h | 4.6h | 133.4h |
-| Worker/headless AI generation | 30.8h | 58.5h | 103.7h | 439.8h |
-| Additive observed work | 56.3h | 163.6h | 800.6h | 2,927.9h |
-| Interactive sessions | 2,678 | 4,115 | 6,347 | 8,497 |
-| Worker sessions | 97 | 504 | 1,428 | 11,745 |
+| Interactive human attention | 8.0h | 30.8h | 328.7h | 841.4h |
+| Interactive AI generation | 40.3h | 113.2h | 371.6h | 1607.5h |
+| Worker-classified human attention | 0.0h | 2.2h | 4.6h | 133.4h |
+| Worker/headless AI generation | 3.5h | 58.7h | 107.0h | 443.2h |
+| Additive observed work | 51.8h | 203.2h | 809.0h | 2,979.7h |
+| Interactive sessions | 947 | 5,015 | 7,288 | 9,439 |
+| Worker sessions | 91 | 531 | 1,512 | 11,835 |
 
 _Screen time from screen-time-history:daily-observations; collection status: ok. *365-day estimate uses observed calendar coverage._
 
@@ -30,7 +30,7 @@ _Periods are completed local calendar days ending at midnight; today is excluded
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 260 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 261 days of local assistant session history (not extrapolated)._
 
 _Assistant session sources: OpenCode, OpenCode 2._
 
@@ -38,9 +38,9 @@ _Assistant session sources: OpenCode, OpenCode 2._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-6 | 10,820 | 55K | 11.1M | 1,466.6M | 159.6M | 90.2% | 223 | 88.6h |
-| claude-opus-5-5 | 9,008 | 45K | 4.4M | 1,124.2M | 55.2M | 95.3% | 194 | 33.0h |
-| claude-sonnet-5-6 | 5,584 | 19K | 1.4M | 208.1M | 20.8M | 90.9% | 3,839 | 12.1h |
+| claude-opus-5-6 | 10,875 | 55K | 11.1M | 1,474.0M | 161.3M | 90.1% | 223 | 88.9h |
+| claude-opus-5-5 | 8,991 | 45K | 4.4M | 1,123.3M | 55.1M | 95.3% | 192 | 33.0h |
+| claude-sonnet-5-6 | 5,600 | 19K | 1.4M | 209.3M | 21.0M | 90.9% | 3,841 | 12.2h |
 | claude-sonnet-5-5 | 783 | 244K | 472K | 9.6M | 6.4M | 59.1% | 680 | 3.1h |
 | claude-fable-5-2 | 683 | 2K | 554K | 66.2M | 10.9M | 85.9% | 86 | 8.7h |
 | studio-glm-5.3-flash | 635 | 1.4M | 115K | 34.1M | 0 | 96.0% | 37 | 2.6h |
@@ -52,18 +52,18 @@ _Assistant session sources: OpenCode, OpenCode 2._
 | claude-haiku-5-5 | 18 | 72 | 2K | 0 | 20K | 0.0% | 18 | 0.0h |
 | deepseek-v4.1-flash | 5 | 66K | 15 | 0 | 0 | 0.0% | 5 | 0.0h |
 | minimax-m4 | 1 | 13K | 4 | 128 | 0 | 1.0% | 1 | 0.0h |
-| **Total** | **28,204** | **2.6M** | **18.3M** | **2,926.5M** | **254.8M** | **91.9%** | **5,416** | **150.1h** |
+| **Total** | **28,258** | **2.6M** | **18.4M** | **2,934.3M** | **256.6M** | **91.9%** | **5,416** | **150.4h** |
 
-_3,202.5M total tokens processed. 91.9% cache hit rate._
+_3,212.0M total tokens processed. 91.9% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 44,962 | 310K | 18.5M | 5,828.6M | 364.1M | 94.1% | 1,267 | 248.6h |
-| claude-opus-5-6 | 10,820 | 55K | 11.1M | 1,466.6M | 159.6M | 90.2% | 223 | 88.6h |
+| claude-opus-5-5 | 44,943 | 310K | 18.4M | 5,826.6M | 363.9M | 94.1% | 1,265 | 248.5h |
+| claude-opus-5-6 | 10,875 | 55K | 11.1M | 1,474.0M | 161.3M | 90.1% | 223 | 88.9h |
 | studio-glm-5.3-flash | 7,521 | 12.7M | 1.0M | 773.9M | 0 | 98.4% | 161 | 15.1h |
-| claude-sonnet-5-6 | 5,584 | 19K | 1.4M | 208.1M | 20.8M | 90.9% | 3,839 | 12.1h |
+| claude-sonnet-5-6 | 5,600 | 19K | 1.4M | 209.3M | 21.0M | 90.9% | 3,841 | 12.2h |
 | claude-sonnet-5-5 | 3,125 | 325K | 1.8M | 127.9M | 19.6M | 86.5% | 1,712 | 11.7h |
 | claude-fable-5-2 | 1,736 | 4K | 1.2M | 225.2M | 30.1M | 88.2% | 145 | 115.6h |
 | gpt-6.2-astra-fast | 1,326 | 27.3M | 372K | 171.1M | 0 | 86.2% | 5 | 6.2h |
@@ -89,9 +89,9 @@ _3,202.5M total tokens processed. 91.9% cache hit rate._
 | gpt-6.1-sol-fast | 1 | 28K | 479 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6.1-terra | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | minimax-m4 | 1 | 13K | 4 | 128 | 0 | 1.0% | 1 | 0.0h |
-| **Total** | **77,858** | **63.8M** | **37.0M** | **8,920.8M** | **597.1M** | **93.1%** | **8,506** | **515.1h** |
+| **Total** | **77,910** | **63.8M** | **37.0M** | **8,927.6M** | **598.8M** | **93.1%** | **8,506** | **515.4h** |
 
-_9,618.9M total tokens processed. 93.1% cache hit rate._
+_9,627.4M total tokens processed. 93.1% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -104,10 +104,10 @@ _9,618.9M total tokens processed. 93.1% cache hit rate._
 | gpt-5.6-terra | 16,886 | 284.7M | 3.0M | 1,283.6M | 0 | 81.8% | 1,615 | 58.0h |
 | gpt-6-luna | 14,656 | 329.2M | 5.1M | 1,000.6M | 819K | 75.2% | 4,395 | 59.5h |
 | gpt-6-astra | 12,815 | 62.3M | 3.8M | 2,130.0M | 0 | 97.2% | 399 | 128.9h |
-| claude-opus-5-6 | 10,820 | 55K | 11.1M | 1,466.6M | 159.6M | 90.2% | 223 | 88.6h |
+| claude-opus-5-6 | 10,875 | 55K | 11.1M | 1,474.0M | 161.3M | 90.1% | 223 | 88.9h |
 | studio-glm-5.3-flash | 8,822 | 15.3M | 1.2M | 834.0M | 0 | 98.2% | 217 | 16.8h |
 | gpt-5.5 | 7,078 | 45.3M | 2.0M | 717.6M | 0 | 94.1% | 129 | 33.4h |
-| claude-sonnet-5-6 | 5,584 | 19K | 1.4M | 208.1M | 20.8M | 90.9% | 3,839 | 12.1h |
+| claude-sonnet-5-6 | 5,600 | 19K | 1.4M | 209.3M | 21.0M | 90.9% | 3,841 | 12.2h |
 | claude-sonnet-5-5 | 5,267 | 346K | 3.3M | 263.0M | 47.4M | 84.6% | 2,474 | 27.4h |
 | claude-fable-5-2 | 4,540 | 10K | 3.3M | 705.4M | 55.7M | 92.7% | 155 | 140.9h |
 | gpt-6-sol | 2,982 | 26.8M | 437K | 233.2M | 0 | 89.7% | 328 | 14.7h |
@@ -139,17 +139,17 @@ _9,618.9M total tokens processed. 93.1% cache hit rate._
 | mtplx-qwen38-27b-optimized-quality | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | nemotron-3.5-lightning-30b-a3b | 1 | 49K | 107 | 0 | 0 | 0.0% | 1 | 0.0h |
 | qwen/qwen3.8-flash | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **304,821** | **1,405.3M** | **103.0M** | **37,542.6M** | **1,028.7M** | **93.9%** | **20,082** | **1,995.4h** |
+| **Total** | **304,892** | **1,405.3M** | **103.1M** | **37,551.3M** | **1,030.6M** | **93.9%** | **20,084** | **1,995.8h** |
 
-_40,079.7M total tokens processed. 93.9% cache hit rate._
+_40,090.3M total tokens processed. 93.9% cache hit rate._
 
 ## AI Harness Usage
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 11,910 | 1,242.1M | 213,392 | 27,557.9M | 12,840 |
-| OpenCode 2 | 65,948 | 8,376.7M | 91,429 | 12,521.8M | 7,242 |
-| **Total** | **77,858** | **9,618.9M** | **304,821** | **40,079.7M** | **20,082** |
+| OpenCode | 11,892 | 1,240.0M | 213,393 | 27,557.9M | 12,841 |
+| OpenCode 2 | 66,018 | 8,387.3M | 91,499 | 12,532.4M | 7,243 |
+| **Total** | **77,910** | **9,627.4M** | **304,892** | **40,090.3M** | **20,084** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -170,7 +170,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-25 06:01 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-25 07:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
