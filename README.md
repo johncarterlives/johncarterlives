@@ -40,8 +40,8 @@ _Assistant session sources: OpenCode, OpenCode 2._
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | claude-opus-5-6 | 13,116 | 75K | 13.2M | 1,760.3M | 213.4M | 89.2% | 308 | 104.3h |
 | claude-sonnet-5-6 | 6,163 | 21K | 1.7M | 262.5M | 25.7M | 91.1% | 3,886 | 15.2h |
-| claude-opus-5-5 | 4,454 | 18K | 2.5M | 561.2M | 21.6M | 96.3% | 93 | 16.9h |
-| claude-fable-5-2 | 512 | 1K | 431K | 48.1M | 10.0M | 82.7% | 89 | 9.5h |
+| claude-opus-5-5 | 4,218 | 17K | 2.3M | 530.8M | 21.0M | 96.2% | 90 | 16.2h |
+| claude-fable-5-2 | 485 | 1K | 415K | 46.7M | 9.9M | 82.5% | 84 | 9.4h |
 | claude-sonnet-5-5 | 390 | 124K | 268K | 6.3M | 4.1M | 59.5% | 291 | 2.0h |
 | studio-glm-5.3-flash | 390 | 886K | 54K | 18.9M | 0 | 95.5% | 25 | 1.6h |
 | kimi-k3.2-flash | 251 | 31K | 129K | 7.9M | 730K | 91.2% | 74 | 0.9h |
@@ -52,9 +52,9 @@ _Assistant session sources: OpenCode, OpenCode 2._
 | claude-haiku-5-5 | 18 | 72 | 2K | 0 | 20K | 0.0% | 18 | 0.0h |
 | deepseek-v4.1-flash | 1 | 13K | 3 | 0 | 0 | 0.0% | 1 | 0.0h |
 | minimax-m4 | 1 | 13K | 4 | 128 | 0 | 1.0% | 1 | 0.0h |
-| **Total** | **25,851** | **6.5M** | **18.5M** | **2,670.1M** | **276.0M** | **90.4%** | **5,230** | **154.7h** |
+| **Total** | **25,588** | **6.5M** | **18.3M** | **2,638.1M** | **275.3M** | **90.3%** | **5,222** | **153.9h** |
 
-_2,971.2M total tokens processed. 90.4% cache hit rate._
+_2,938.4M total tokens processed. 90.3% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
@@ -170,7 +170,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-27 21:17 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-27 22:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
