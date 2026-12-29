@@ -38,22 +38,22 @@ _Assistant session sources: OpenCode, OpenCode 2._
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-6 | 13,835 | 76K | 13.9M | 1,851.1M | 224.4M | 89.2% | 356 | 108.9h |
-| claude-sonnet-5-6 | 6,255 | 21K | 1.7M | 272.2M | 26.0M | 91.3% | 3,890 | 15.6h |
-| claude-opus-5-5 | 3,663 | 14K | 2.1M | 490.5M | 16.8M | 96.7% | 59 | 15.3h |
+| claude-opus-5-6 | 13,805 | 76K | 13.9M | 1,848.8M | 223.9M | 89.2% | 355 | 108.5h |
+| claude-sonnet-5-6 | 6,235 | 21K | 1.7M | 270.1M | 25.4M | 91.4% | 3,890 | 15.6h |
+| claude-opus-5-5 | 3,630 | 14K | 2.1M | 487.6M | 16.6M | 96.7% | 59 | 15.2h |
 | claude-fable-5-2 | 483 | 1K | 412K | 46.5M | 9.7M | 82.7% | 83 | 9.4h |
-| claude-sonnet-5-5 | 276 | 96K | 205K | 2.1M | 3.4M | 38.0% | 241 | 1.5h |
+| claude-sonnet-5-5 | 260 | 96K | 195K | 1.9M | 3.3M | 36.4% | 225 | 1.5h |
 | kimi-k3.2-flash | 251 | 31K | 129K | 7.9M | 730K | 91.2% | 74 | 0.9h |
 | hy4-flash | 244 | 4.6M | 117K | 426K | 0 | 8.3% | 221 | 3.5h |
 | studio-glm-5.3-flash | 144 | 250K | 19K | 6.6M | 0 | 96.4% | 9 | 0.3h |
 | hy4-flash-free | 140 | 28K | 780 | 52K | 0 | 64.7% | 130 | 0.0h |
-| gemini-4-argon | 82 | 319K | 15K | 3K | 0 | 1.1% | 82 | 0.6h |
+| gemini-4-argon | 78 | 311K | 14K | 3K | 0 | 1.1% | 78 | 0.5h |
 | kimi-k3.1-pro | 76 | 230K | 20K | 4.0M | 195K | 90.4% | 8 | 0.3h |
 | claude-haiku-5-5 | 18 | 72 | 2K | 0 | 20K | 0.0% | 18 | 0.0h |
 | claude-haiku-4-5 | 3 | 13 | 216 | 51K | 25K | 66.5% | 1 | 0.0h |
-| **Total** | **25,470** | **5.7M** | **18.8M** | **2,681.8M** | **281.4M** | **90.3%** | **5,166** | **156.2h** |
+| **Total** | **25,367** | **5.7M** | **18.7M** | **2,674.2M** | **280.0M** | **90.3%** | **5,145** | **155.7h** |
 
-_2,987.8M total tokens processed. 90.3% cache hit rate._
+_2,978.9M total tokens processed. 90.3% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
@@ -169,7 +169,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-29 02:13 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-29 03:00 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
