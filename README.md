@@ -53,14 +53,14 @@ _Assistant session sources: OpenCode, OpenCode 2._
 | claude-haiku-4-5 | 3 | 13 | 216 | 51K | 25K | 66.5% | 1 | 0.0h |
 | **Total** | **20,060** | **18.2M** | **16.6M** | **1,595.4M** | **197.9M** | **88.1%** | **7,655** | **82.1h** |
 
-_1,828.2M total tokens processed. 88.1% cache hit rate._
+_1,828.3M total tokens processed. 88.1% cache hit rate._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| claude-opus-5-5 | 41,429 | 305K | 17.7M | 5,255.7M | 314.5M | 94.3% | 1,090 | 178.7h |
-| claude-opus-5-6 | 20,990 | 136K | 21.4M | 2,786.7M | 338.7M | 89.2% | 674 | 148.2h |
+| claude-opus-5-5 | 41,414 | 305K | 17.7M | 5,254.8M | 314.2M | 94.4% | 1,088 | 178.7h |
+| claude-opus-5-6 | 20,999 | 136K | 21.4M | 2,787.2M | 338.9M | 89.2% | 676 | 148.3h |
 | claude-sonnet-5-6 | 7,906 | 27K | 2.8M | 450.4M | 47.0M | 90.5% | 4,002 | 24.0h |
 | studio-glm-5.3-flash | 7,902 | 12.9M | 1.0M | 774.0M | 0 | 98.4% | 517 | 15.3h |
 | claude-sonnet-5-5 | 5,871 | 338K | 1.9M | 94.9M | 22.1M | 80.8% | 4,871 | 11.6h |
@@ -89,9 +89,9 @@ _1,828.2M total tokens processed. 88.1% cache hit rate._
 | gpt-6.1-terra | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | gpt-6.2-sol | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | minimax-m4 | 1 | 13K | 4 | 128 | 0 | 1.0% | 1 | 0.0h |
-| **Total** | **90,967** | **47.8M** | **51.6M** | **9,528.7M** | **744.4M** | **92.3%** | **15,989** | **415.3h** |
+| **Total** | **90,961** | **47.8M** | **51.6M** | **9,528.3M** | **744.2M** | **92.3%** | **15,989** | **415.3h** |
 
-_10,372.7M total tokens processed. 92.3% cache hit rate._
+_10,372.1M total tokens processed. 92.3% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -101,7 +101,7 @@ _10,372.7M total tokens processed. 92.3% cache hit rate._
 | gpt-5.6-sol | 54,087 | 245.8M | 12.5M | 7,425.8M | 0 | 96.8% | 520 | 440.4h |
 | gpt-6.1-sol | 38,695 | 220.9M | 8.1M | 4,031.8M | 0 | 94.8% | 2,399 | 216.8h |
 | gpt-6.1-sol-fast | 24,246 | 84.2M | 6.9M | 3,587.5M | 0 | 97.7% | 99 | 195.2h |
-| claude-opus-5-6 | 20,990 | 136K | 21.4M | 2,786.7M | 338.7M | 89.2% | 674 | 148.2h |
+| claude-opus-5-6 | 20,999 | 136K | 21.4M | 2,787.2M | 338.9M | 89.2% | 676 | 148.3h |
 | gpt-5.6-terra | 16,886 | 284.7M | 3.0M | 1,283.6M | 0 | 81.8% | 1,615 | 58.0h |
 | gpt-6-luna | 14,656 | 329.2M | 5.1M | 1,000.6M | 819K | 75.2% | 4,395 | 59.5h |
 | gpt-6-astra | 12,815 | 62.3M | 3.8M | 2,130.0M | 0 | 97.2% | 399 | 128.9h |
@@ -144,17 +144,17 @@ _10,372.7M total tokens processed. 92.3% cache hit rate._
 | mtplx-qwen38-27b-optimized-quality | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | nemotron-3.5-lightning-30b-a3b | 1 | 49K | 107 | 0 | 0 | 0.0% | 1 | 0.0h |
 | qwen/qwen3.8-flash | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **327,559** | **1,427.3M** | **121.7M** | **39,462.3M** | **1,260.0M** | **93.6%** | **27,937** | **2,092.7h** |
+| **Total** | **327,568** | **1,427.3M** | **121.7M** | **39,462.8M** | **1,260.2M** | **93.6%** | **27,939** | **2,092.7h** |
 
-_42,271.4M total tokens processed. 93.6% cache hit rate._
+_42,272.1M total tokens processed. 93.6% cache hit rate._
 
 ## AI Harness Usage
 
 | Harness | Requests (30d) | Tokens (30d) | Requests (all time) | Tokens (all time) | Sessions (all time) |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| OpenCode | 10,000 | 1,073.5M | 213,572 | 27,562.4M | 13,005 |
-| OpenCode 2 | 80,967 | 9,299.1M | 113,987 | 14,708.9M | 14,932 |
-| **Total** | **90,967** | **10,372.7M** | **327,559** | **42,271.4M** | **27,937** |
+| OpenCode | 9,990 | 1,072.7M | 213,573 | 27,562.5M | 13,006 |
+| OpenCode 2 | 80,971 | 9,299.3M | 113,995 | 14,709.6M | 14,933 |
+| **Total** | **90,961** | **10,372.1M** | **327,568** | **42,272.1M** | **27,939** |
 
 _Counts combine local harness logs across installed coding assistants (OpenCode, OpenCode 2, Antigravity, agy, Claude Code, Codex, Amp, Hermes, Pi, Gemini CLI). Terminal multiplexers such as Herdr attribute usage to each underlying harness without double-counting._
 <!-- STATS-END -->
@@ -175,7 +175,7 @@ _Counts combine local harness logs across installed coding assistants (OpenCode,
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2027-01-02 04:01 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2027-01-02 05:01 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
